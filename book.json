@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "name": "Vespa GTR in Rosso Corallo, O-Lack/Originallack,Rosso & Bianco",
+        "image": "https://i.pinimg.com/1200x/d2/fd/13/d2fd1354337e16572fe245e7d571acba.jpg",
+        "price": "1500",
+        "color": "Red"
+    },
+    {
+        "id": 2,
+        "name": "Vespa Sprint 150 in Verde Mela Metallic, fully restored 1976 model",
+        "image": "https://i.pinimg.com/736x/87/ae/ca/87aeca23ac888c37a5cdd4b71155e5b7.jpg",
+        "price": "1800",
+        "color": "Green"
+    },
+    {
+        "id": 3,
+        "name": "Vespa PX 200 E in Blu Marina, excellent condition, 1983 edition",
+        "image": "https://i.pinimg.com/736x/a1/af/89/a1af893000cfe1444c61fdd9b9dc0339.jpg",
+        "price": "2000",
+        "color": "Blue"
+    },
+    {
+        "id": 4,
+        "name": "Vespa 125 Primavera in Giallo Cromo, original paint, 1974 classic",
+        "image": "https://i.pinimg.com/1200x/88/58/55/885855d7a6bc542e28cfe1acac0dc252.jpg",
+        "price": "1700",
+        "color": "Yellow"
+    },
+    {
+        "id": 5,
+        "name": "Vespa 50 Special in Bianco Neve, vintage edition with chrome mirrors",
+        "image": "https://i.pinimg.com/1200x/28/51/83/285183a2133feb766fb14514d1e73110.jpg",
+        "price": "1300",
+        "color": "White"
+    },
+    {
+        "id": 6,
+        "name": "Vespa 946 Emporio Armani Edition, limited luxury model",
+        "image": "https://i.pinimg.com/736x/0c/42/d3/0c42d3436b2f79b73555b890bf61bfbd.jpg",
+        "price": "9500",
+        "color": "Gray"
+    },
+    {
+        "id": 7,
+        "name": "Vespa Primavera Sean Wotherspoon Edition, colorful retro design",
+        "image": "https://i.pinimg.com/1200x/8c/59/86/8c5986bcc8addd599b588a693544c553.jpg",
+        "price": "5500",
+        "color": "Multicolor"
+    },
+    {
+        "id": 8,
+        "name": "Vespa GTS Super 300 in Nero Lucido, modern classic style",
+        "image": "https://i.pinimg.com/1200x/05/44/43/054443c0b416a3dfac5b69480f15d16c.jpg",
+        "price": "7200",
+        "color": "Black"
+    }
+]
